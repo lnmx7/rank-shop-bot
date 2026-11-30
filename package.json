@@ -1,0 +1,15 @@
+{
+  "name": "rank-shop-bot",
+  "version": "1.0.0",
+  "description": "بوت بيع رتب مطور بلغة Node.js مع دعم أوامر سلاش وبريفكس",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "Ahmed dS",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.11.0",
+    "st.db": "^4.4.2"
+  }
+}
