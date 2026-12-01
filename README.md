@@ -5,6 +5,7 @@
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/rank-shop-bot) · [⬇️ Download / تحميل](https://ahmadds.qzz.io/files/sell_role.zip)
 
 **Version:** 1.0.0  
+**Language:** JavaScript  
 `Discord` `Bot` `JavaScript` `Node.js` `ProBot` `Roles` `Shop` `Dark Studio`
 
 ## 🚀 Setup
