@@ -2,7 +2,7 @@
 
 > A Discord bot that sells roles for ProBot credits. Supports slash and prefix commands, and automatically grants the role and unlocks the room once the transfer is confirmed.
 
-[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/rank-shop-bot) · [⬇️ Download / تحميل](https://ahmadds.qzz.io/files/sell_role.zip)
+[🌐 Live page / صفحة المشروع](https://lnmxapp.com/w/rank-shop-bot) · [⬇️ Download / تحميل](https://lnmxapp.com/files/sell_role.zip)
 
 **Version:** 1.0.0  
 **Language:** JavaScript  
@@ -42,6 +42,6 @@ node index.js
 بوت ديسكورد لبيع الرتب مقابل كريدت ProBot، يدعم أوامر السلاش والبريفكس، ويعطي الرتبة ويفتح الروم تلقائياً بعد تأكيد التحويل.
 
 ---
-Made with ❤️ — more projects at https://ahmadds.qzz.io
+Made with ❤️ — more projects at https://lnmxapp.com
 
 📦 [All versions / كل الإصدارات](https://github.com/lnmx7/rank-shop-bot/releases)
